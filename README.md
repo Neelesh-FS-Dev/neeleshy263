@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated waving banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c4dff,100:00e5ff&height=180&section=header&text=Neelesh%20Yadav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=React%20Native%20%26%20React%20Developer&descAlignY=60&descSize=18" width="100%" alt="Neelesh Yadav banner" />
+<img src="https://raw.githubusercontent.com/Neelesh-FS-Dev/neeleshy263/main/assets/banner.svg" width="100%" alt="Neelesh Yadav banner" />
 
 <!-- Animated typing headline -->
 <a href="https://neeleshyadav.vercel.app">
@@ -352,4 +352,4 @@ I also ship TypeScript-first **open source** (a secure, WebView-free HTML render
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7c4dff&height=110&section=footer&animation=twinkling" width="100%" alt="footer wave" />
+<img src="https://raw.githubusercontent.com/Neelesh-FS-Dev/neeleshy263/main/assets/footer-wave.svg" width="100%" alt="" />

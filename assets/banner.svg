@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Neelesh Yadav, React Native and React Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.5" stop-color="#7c4dff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0; 0.5 0; -0.5 0" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="20" fill="url(#fade)"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="120" font-size="68" font-weight="700" fill="#ffffff" opacity="0">
+      Neelesh Yadav
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+      <animate attributeName="y" from="136" to="120" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="600" y="172" font-size="26" fill="#e6f7ff" opacity="0">
+      React Native &amp; React Developer
+      <animate attributeName="opacity" from="0" to="1" begin="0.8s" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="600" y="214" font-size="18" fill="#00e5ff" opacity="0">
+      Shipping mobile apps that 20K+ people use · Pune, India
+      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="1.2s" fill="freeze"/>
+    </text>
+  </g>
+</svg>
