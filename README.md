@@ -1,6 +1,9 @@
 <div align="center">
 
-<!-- Animated header -->
+<!-- Animated waving banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7c4dff,100:00e5ff&height=180&section=header&text=Neelesh%20Yadav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=React%20Native%20%26%20React%20Developer&descAlignY=60&descSize=18" width="100%" alt="Neelesh Yadav banner" />
+
+<!-- Animated typing headline -->
 <a href="https://neeleshyadav.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Neelesh+Yadav+%F0%9F%91%8B;React+Native+%26+React+Developer;Shipping+mobile+apps+that+20K%2B+people+use;Building+durable+systems%2C+not+demos" alt="Typing SVG" />
 </a>
@@ -243,6 +246,21 @@ I also ship TypeScript-first **open source** (a secure, WebView-free HTML render
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<!-- Generated daily by .github/workflows/snake.yml (Platane/snk) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Neelesh-FS-Dev/neeleshy263/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Neelesh-FS-Dev/neeleshy263/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Neelesh-FS-Dev/neeleshy263/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+---
+
 ## 📈 GitHub
 
 <div align="center">
@@ -306,3 +324,5 @@ I also ship TypeScript-first **open source** (a secure, WebView-free HTML render
 <sub><i>"Shipped beats perfect, but shipped-and-documented beats shipped."</i></sub>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7c4dff&height=110&section=footer&animation=twinkling" width="100%" alt="footer wave" />
