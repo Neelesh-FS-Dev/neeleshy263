@@ -1,0 +1,53 @@
+name: Refresh live profile data
+
+on:
+  schedule:
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OWNER: ${{ github.repository_owner }}
+      # Hand-picked projects only, so concept-site repos stay off the profile
+      FEATURED: which-bin good-window travel-planner youtube-video-downloader RNGeoFence Smartjobtracker
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build featured-projects table
+        run: |
+          {
+            echo "| Project | Stack | Last pushed |"
+            echo "| :-- | :-- | :-- |"
+            for r in $FEATURED; do
+              gh api "repos/$OWNER/$r" --jq "\"| [\(.name)](\(.html_url)) | \(.language // \"—\") | \(.pushed_at[0:10]) |\""
+            done
+            echo ""
+            echo "<sub>Auto-refreshed $(date -u '+%Y-%m-%d %H:%M') UTC by GitHub Actions</sub>"
+          } > live.md
+
+      - name: Insert into README
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          p = pathlib.Path("README.md")
+          block = pathlib.Path("live.md").read_text().strip()
+          text = p.read_text()
+          new, n = re.subn(r"(<!-- LIVE:START -->).*?(<!-- LIVE:END -->)",
+                           lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text, flags=re.S)
+          assert n == 1, "LIVE markers not found exactly once"
+          p.write_text(new)
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -qm "chore: refresh live profile data" && git push -q)

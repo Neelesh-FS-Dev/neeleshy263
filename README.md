@@ -246,6 +246,26 @@ I also ship TypeScript-first **open source** (a secure, WebView-free HTML render
 
 ---
 
+## ⚡ Live Data
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/Neelesh-FS-Dev?label=Followers&style=for-the-badge&logo=github&labelColor=0d1117&color=00e5ff" />
+<img src="https://img.shields.io/github/last-commit/Neelesh-FS-Dev/which-bin?label=which-bin%20last%20commit&style=for-the-badge&labelColor=0d1117&color=7c4dff" />
+<img src="https://img.shields.io/github/last-commit/Neelesh-FS-Dev/travel-planner?label=travel-planner%20last%20commit&style=for-the-badge&labelColor=0d1117&color=00ff88" />
+
+<br /><br />
+
+<!-- LIVE:START -->
+| Project | Stack | Last pushed |
+| :-- | :-- | :-- |
+| [which-bin](https://github.com/Neelesh-FS-Dev/which-bin) | Python | 2026-12-04 |
+<!-- LIVE:END -->
+
+</div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
