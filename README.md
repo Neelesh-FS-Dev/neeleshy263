@@ -301,11 +301,11 @@ I also ship TypeScript-first **open source** (a secure, WebView-free HTML render
 
 <br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Neelesh-FS-Dev&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Neelesh-FS-Dev&theme=tokyonight" width="95%" />
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Neelesh-FS-Dev&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00e5ff&line=7c4dff&point=ff6b35" width="95%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Neelesh-FS-Dev&theme=tokyonight" width="95%" />
 
 </div>
 
