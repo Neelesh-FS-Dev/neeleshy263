@@ -1,0 +1,34 @@
+name: Refresh GitHub stats card
+
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Shares a queue with live-profile.yml so the two never push to main at the same time
+concurrency:
+  group: profile-main
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      OWNER: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render stats cards from the GitHub API
+        run: python3 scripts/update_stats.py
+
+      - name: Commit if the numbers changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/stats-light.svg
+          git diff --cached --quiet || (git commit -qm "chore: refresh GitHub stats card" && git pull -q --rebase && git push -q)

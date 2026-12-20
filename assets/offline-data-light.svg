@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Offline-first data flow</title>
+<desc id="desc">Four steps from a device outbox to PostgreSQL, with an acknowledgement path back to the device.</desc>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#E9EBEF"/></pattern>
+<marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 z" fill="#596069"/></marker>
+<clipPath id="frame"><rect width="1200" height="350" rx="16"/></clipPath>
+<style>
+.sans{font-family:Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mono{font-family:'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.reveal{animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.flow{stroke-dasharray:3 9;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+.drift{animation:drift 20s linear infinite}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-24px,-24px)}}
+.hl{animation:hl 6s linear infinite;animation-delay:var(--d,0s);fill-opacity:0}
+@keyframes hl{0%{fill-opacity:.22}16%,100%{fill-opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="1200" height="350" rx="16" fill="#FAFAFA"/>
+<g clip-path="url(#frame)"><g class="drift"><rect x="-24" y="-24" width="1248" height="398" fill="url(#dots)"/></g></g>
+<rect x=".5" y=".5" width="1199" height="349" rx="16" fill="none" stroke="#D9DCE1"/>
+<text class="mono" x="48" y="56" font-size="11.5" fill="#596069" letter-spacing="1.6">OFFLINE-FIRST DATA</text><text class="sans" x="48" y="86" font-size="22" fill="#0E1116" font-weight="600">Writes survive dropped connections: an outbox on the device, idempotent on the server</text><rect x="36" y="112" width="552" height="138" rx="16" fill="none" stroke="#D9DCE1" stroke-width="1" stroke-dasharray="5 4"/><text class="mono" x="48" y="130" font-size="10" fill="#8E95A0" letter-spacing="1.2">WORKS WITHOUT SIGNAL</text><line x1="290" y1="193" x2="334" y2="193" stroke="#D9DCE1" stroke-width="1" marker-end="url(#arrow)"/><line x1="578" y1="193" x2="622" y2="193" stroke="#D9DCE1" stroke-width="1" marker-end="url(#arrow)"/><line x1="866" y1="193" x2="910" y2="193" stroke="#D9DCE1" stroke-width="1" marker-end="url(#arrow)"/><path d="M1032 236 V278 H168 V238" fill="none" stroke="#596069" stroke-width="1.2" stroke-dasharray="4 4" marker-end="url(#arrow)"/><circle cx="48" cy="193" r="3.2" fill="#0F766E" opacity="0"><animateMotion dur="5s" begin="0s" repeatCount="indefinite" path="M48 193 H1152"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle><circle cx="48" cy="193" r="3.2" fill="#0F766E" opacity="0"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M48 193 H1152"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5s" begin="2.5s" repeatCount="indefinite"/></circle><circle cx="1032" cy="236" r="3.2" fill="#596069" opacity="0"><animateMotion dur="5s" begin="1.5s" repeatCount="indefinite" path="M1032 236 V278 H168 V236"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5s" begin="1.5s" repeatCount="indefinite"/></circle><g class="reveal" style="--d:0.1s"><rect x="48" y="150" width="240" height="86" rx="12" fill="#FFFFFF" stroke="#D9DCE1"/><text class="sans" x="66" y="186" font-size="15" fill="#0E1116" font-weight="600">Device outbox</text><text class="mono" x="66" y="210" font-size="10.5" fill="#596069">redux-persist · AsyncStorage</text></g><g class="reveal" style="--d:0.2s"><rect x="336" y="150" width="240" height="86" rx="12" fill="#FFFFFF" stroke="#D9DCE1"/><text class="sans" x="354" y="186" font-size="15" fill="#0E1116" font-weight="600">Sync on reconnect</text><text class="mono" x="354" y="210" font-size="10.5" fill="#596069">capped exponential backoff</text></g><g class="reveal" style="--d:0.3s"><rect x="624" y="150" width="240" height="86" rx="12" fill="#FFFFFF" stroke="#D9DCE1"/><text class="sans" x="642" y="186" font-size="15" fill="#0E1116" font-weight="600">API</text><text class="mono" x="642" y="210" font-size="10.5" fill="#596069">Idempotency-Key · rate limits</text></g><g class="reveal" style="--d:0.4s"><rect x="912" y="150" width="240" height="86" rx="12" fill="#FFFFFF" stroke="#D9DCE1"/><text class="sans" x="930" y="186" font-size="15" fill="#0E1116" font-weight="600">PostgreSQL</text><text class="mono" x="930" y="210" font-size="10.5" fill="#596069">RLS · one transaction per write</text></g><text class="mono" x="600" y="302" font-size="11" fill="#596069" text-anchor="middle">server ack removes the item from the outbox</text><text class="sans" x="48" y="334" font-size="13" fill="#596069">Verified: Anchor Mart&#x27;s delivery app (outbox with Idempotency-Key) and Soul33&#x27;s offline download queue.</text>
+</svg>

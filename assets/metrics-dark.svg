@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Engineering metrics</title>
+<desc id="desc">Six verified figures: years, apps on stores, concurrent sessions, re-render reduction, store rating, API latency.</desc>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1A1D22"/></pattern>
+<marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 z" fill="#8A909A"/></marker>
+<clipPath id="frame"><rect width="1200" height="400" rx="16"/></clipPath>
+<style>
+.sans{font-family:Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mono{font-family:'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.reveal{animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.flow{stroke-dasharray:3 9;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+.blink{animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+.drift{animation:drift 20s linear infinite}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-24px,-24px)}}
+.hl{animation:hl 6s linear infinite;animation-delay:var(--d,0s);fill-opacity:0}
+@keyframes hl{0%{fill-opacity:.22}16%,100%{fill-opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<rect width="1200" height="400" rx="16" fill="#0A0B0D"/>
+<g clip-path="url(#frame)"><g class="drift"><rect x="-24" y="-24" width="1248" height="448" fill="url(#dots)"/></g></g>
+<rect x=".5" y=".5" width="1199" height="399" rx="16" fill="none" stroke="#262A31"/>
+<text class="mono" x="48" y="56" font-size="11.5" fill="#8A909A" letter-spacing="1.6">ENGINEERING METRICS</text><text class="sans" x="48" y="86" font-size="22" fill="#ECEEF1" font-weight="600">Figures from shipped work. Each one traces to a source I can name.</text><g class="reveal" style="--d:0.1s"><rect x="48" y="112" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="72" y="128" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="72" y="174" font-size="40" fill="#2DD4BF" font-weight="600">3.9</text><text class="sans" x="72" y="200" font-size="14" fill="#ECEEF1">years of professional experience</text><text class="mono" x="72" y="220" font-size="10" fill="#5B616C">Résumé · since Jan 2023</text></g><g class="reveal" style="--d:0.18s"><rect x="420" y="112" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="444" y="128" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="444" y="174" font-size="40" fill="#2DD4BF" font-weight="600">8</text><text class="sans" x="444" y="200" font-size="14" fill="#ECEEF1">apps live on the App Store and Google Play</text><text class="mono" x="444" y="220" font-size="10" fill="#5B616C">Résumé · EC Info Solutions role</text></g><g class="reveal" style="--d:0.26s"><rect x="792" y="112" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="816" y="128" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="816" y="174" font-size="40" fill="#2DD4BF" font-weight="600">200+</text><text class="sans" x="816" y="200" font-size="14" fill="#ECEEF1">concurrent WebSocket sessions</text><text class="mono" x="816" y="220" font-size="10" fill="#5B616C">Soul33 realtime chat</text></g><g class="reveal" style="--d:0.34s"><rect x="48" y="252" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="72" y="268" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="72" y="314" font-size="40" fill="#2DD4BF" font-weight="600">40%</text><text class="sans" x="72" y="340" font-size="14" fill="#ECEEF1">fewer re-renders on the Yoke feed</text><text class="mono" x="72" y="360" font-size="10" fill="#5B616C">Profiled with React DevTools and Flipper</text></g><g class="reveal" style="--d:0.42s"><rect x="420" y="252" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="444" y="268" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="444" y="314" font-size="40" fill="#2DD4BF" font-weight="600">4.9 / 4.6</text><text class="sans" x="444" y="340" font-size="14" fill="#ECEEF1">store rating, Yoke (iOS / Android)</text><text class="mono" x="444" y="360" font-size="10" fill="#5B616C">App Store and Google Play</text></g><g class="reveal" style="--d:0.5s"><rect x="792" y="252" width="360" height="120" rx="14" fill="#111316" stroke="#262A31" stroke-width="1"/><rect x="816" y="268" width="18" height="2" rx="1" fill="#2DD4BF" stroke="#2DD4BF" stroke-width="1"/><text class="sans" x="816" y="314" font-size="40" fill="#2DD4BF" font-weight="600">800 → 400 ms</text><text class="sans" x="816" y="340" font-size="14" fill="#ECEEF1">REST response time, Node.js and MySQL</text><text class="mono" x="816" y="360" font-size="10" fill="#5B616C">Indexing and caching</text></g>
+</svg>
