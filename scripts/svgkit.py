@@ -24,8 +24,8 @@ THEMES = {
 _CSS = """
 .sans{font-family:__SANS__}
 .mono{font-family:__MONO__}
-.reveal{animation:reveal .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
-@keyframes reveal{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.reveal{animation:reveal .9s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
+@keyframes reveal{from{transform:translateY(10px)}to{transform:none}}
 .flow{stroke-dasharray:3 9;animation:flow 1.4s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-12}}
 .blink{animation:blink 2.4s ease-in-out infinite}
